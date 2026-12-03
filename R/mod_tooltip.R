@@ -200,6 +200,3 @@ mod_tooltip <- function(
     }
   )
 }
-
-# Lightweight null-coalescing operator (avoid rlang dependency)
-`%||%` <- function(x, y) if (!is.null(x)) x else y
