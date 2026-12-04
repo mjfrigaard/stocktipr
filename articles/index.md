@@ -15,3 +15,8 @@
   structure](https://mjfrigaard.github.io/stocktipr/articles/modules.md):
 - [Structure](https://mjfrigaard.github.io/stocktipr/articles/structure.md):
 - [Theme](https://mjfrigaard.github.io/stocktipr/articles/theme.md):
+
+### Code health
+
+- [Code
+  complexity](https://mjfrigaard.github.io/stocktipr/articles/complexity.md):
