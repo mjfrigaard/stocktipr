@@ -55,6 +55,10 @@ articles:
       - modules
       - structure
       - theme
+  - title: "Code health"
+    navbar: ~
+    contents:
+      - articles/complexity
 
 reference:
   - title: "App"
